@@ -1,0 +1,8 @@
+fps 120 noise 2.0px rallies 16: shots 96 found 85 (89%), extra shots 15
+  speed error: median -2.2%, mean abs 6.1%, 90th pct abs 14.9%
+  flat     n= 20 correct 100%  {'flat': 20}
+  topspin  n= 23 correct 100%  {'topspin': 23}
+  slice    n= 18 correct 100%  {'slice': 18}
+  lob      n=  8 correct 100%  {'lob': 8}
+  serves n=16 speed err mean abs 1.4%
+  focal err mean abs 1.0%

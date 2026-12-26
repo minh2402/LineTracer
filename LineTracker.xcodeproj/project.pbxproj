@@ -1,0 +1,408 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		703E31B9F3725FB9903EFB5B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6567BB993406ECC4CE36085C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 57E717AD92D2DC7E06D3446C;
+			remoteInfo = LineTracker;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1BD2CAE29B066960B721E6A1 /* LineTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LineTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		549BAF3CCC0DFBD728B5BD4E /* LineTrackerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LineTrackerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		C3B379CC3467232714B67D1C /* LineTracker */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LineTracker;
+			sourceTree = "<group>";
+		};
+		BB4B84A23751CDDC2E7A9A51 /* LineTrackerTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LineTrackerTests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9F8632F00444C27F309AC0AA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		87A5DF069BF25EDD121677E7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		71DDFFFC77E4AC8A5DF5E7FC = {
+			isa = PBXGroup;
+			children = (
+				C3B379CC3467232714B67D1C /* LineTracker */,
+				BB4B84A23751CDDC2E7A9A51 /* LineTrackerTests */,
+				E589EA24C303AF5E8757BCC3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E589EA24C303AF5E8757BCC3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1BD2CAE29B066960B721E6A1 /* LineTracker.app */,
+				549BAF3CCC0DFBD728B5BD4E /* LineTrackerTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		57E717AD92D2DC7E06D3446C /* LineTracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 59C9183A40615DB9FCA2074D /* Build configuration list for PBXNativeTarget "LineTracker" */;
+			buildPhases = (
+				33B4FCB843E96CA450B7CFB7 /* Sources */,
+				9F8632F00444C27F309AC0AA /* Frameworks */,
+				EB9902E2E730EE894F8BB752 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				C3B379CC3467232714B67D1C /* LineTracker */,
+			);
+			name = LineTracker;
+			packageProductDependencies = (
+			);
+			productName = LineTracker;
+			productReference = 1BD2CAE29B066960B721E6A1 /* LineTracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F08873242578551AED696A31 /* LineTrackerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 191DDF6B5A8ACB6A1E61C860 /* Build configuration list for PBXNativeTarget "LineTrackerTests" */;
+			buildPhases = (
+				E6A01DFA3310F89298186AEB /* Sources */,
+				87A5DF069BF25EDD121677E7 /* Frameworks */,
+				AA04CE712582E9637F847376 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9DFA70C8A6CB629CA41D52D5 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				BB4B84A23751CDDC2E7A9A51 /* LineTrackerTests */,
+			);
+			name = LineTrackerTests;
+			packageProductDependencies = (
+			);
+			productName = LineTrackerTests;
+			productReference = 549BAF3CCC0DFBD728B5BD4E /* LineTrackerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6567BB993406ECC4CE36085C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					57E717AD92D2DC7E06D3446C = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					F08873242578551AED696A31 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 57E717AD92D2DC7E06D3446C;
+					};
+				};
+			};
+			buildConfigurationList = E97FA501FAF51031D5028CDF /* Build configuration list for PBXProject "LineTracker" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 71DDFFFC77E4AC8A5DF5E7FC;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E589EA24C303AF5E8757BCC3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				57E717AD92D2DC7E06D3446C /* LineTracker */,
+				F08873242578551AED696A31 /* LineTrackerTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EB9902E2E730EE894F8BB752 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA04CE712582E9637F847376 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		33B4FCB843E96CA450B7CFB7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E6A01DFA3310F89298186AEB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9DFA70C8A6CB629CA41D52D5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 57E717AD92D2DC7E06D3446C /* LineTracker */;
+			targetProxy = 703E31B9F3725FB9903EFB5B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		141F2140DABADD44533A5B0C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		222710333A644D563F650D8A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		CCB5993FF44E14FB971789FD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = LineTracker;
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "LineTracker films your match so it can track the ball.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Only used if you turn on Record sound. Tracking does not need it.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "LineTracker saves highlight clips to Photos when you ask it to.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "LineTracker imports match videos you pick from Photos.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIFileSharingEnabled = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourname.LineTracker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Debug;
+		};
+		D09C591062F0F9B046539701 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = LineTracker;
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "LineTracker films your match so it can track the ball.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Only used if you turn on Record sound. Tracking does not need it.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "LineTracker saves highlight clips to Photos when you ask it to.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "LineTracker imports match videos you pick from Photos.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIFileSharingEnabled = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourname.LineTracker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		BD3669AD26016CFE02F7E3A7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourname.LineTrackerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LineTracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LineTracker";
+			};
+			name = Debug;
+		};
+		30C40D611337B1AC32DE2CBF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourname.LineTrackerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LineTracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LineTracker";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E97FA501FAF51031D5028CDF /* Build configuration list for PBXProject "LineTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				141F2140DABADD44533A5B0C /* Debug */,
+				222710333A644D563F650D8A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		59C9183A40615DB9FCA2074D /* Build configuration list for PBXNativeTarget "LineTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CCB5993FF44E14FB971789FD /* Debug */,
+				D09C591062F0F9B046539701 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		191DDF6B5A8ACB6A1E61C860 /* Build configuration list for PBXNativeTarget "LineTrackerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BD3669AD26016CFE02F7E3A7 /* Debug */,
+				30C40D611337B1AC32DE2CBF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6567BB993406ECC4CE36085C /* Project object */;
+}
